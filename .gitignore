@@ -1,0 +1,12 @@
+*.asv
+*.m~
+*.slx.autosave
+*.mdl.autosave
+slprj/
+*.slxc
+*.mex*
+codegen/
+simulink_cache/
+simulink_codegen/
+.DS_Store
+Thumbs.db
